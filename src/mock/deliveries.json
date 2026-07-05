@@ -1,0 +1,30 @@
+[
+  {
+    "id": "delivery-7001",
+    "orderId": "order-5001",
+    "assignedTo": "user-delivery-1",
+    "status": "shipping",
+    "customer": {
+      "name": "Dara Chan",
+      "phone": "+855 96 222 333",
+      "address": "St. 105, House 42, Siem Reap, Cambodia"
+    },
+    "assignedAt": "2026-06-30T09:00:00.000Z",
+    "updatedAt": "2026-07-01T09:00:00.000Z",
+    "notes": "Call customer before arrival."
+  },
+  {
+    "id": "delivery-7002",
+    "orderId": "order-5002",
+    "assignedTo": "user-delivery-1",
+    "status": "order_confirmed",
+    "customer": {
+      "name": "Dara Chan",
+      "phone": "+855 96 222 333",
+      "address": "St. 105, House 42, Siem Reap, Cambodia"
+    },
+    "assignedAt": "2026-07-03T10:00:00.000Z",
+    "updatedAt": "2026-07-03T10:00:00.000Z",
+    "notes": "Cash on delivery — collect $733.80."
+  }
+]
