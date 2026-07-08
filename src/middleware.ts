@@ -117,4 +117,8 @@ export const config = {
     "/forgot-password",
     "/reset-password",
   ],
+  missing: [
+    { type: "header", key: "next-router-prefetch" },
+    { type: "header", key: "purpose", value: "prefetch" },
+  ],
 };

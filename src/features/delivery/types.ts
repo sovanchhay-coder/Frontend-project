@@ -21,3 +21,8 @@ export interface UpdateDeliveryStatusInput {
   deliveryId: string;
   status: OrderStatus;
 }
+
+export interface UpdateDeliveryNotesInput {
+  deliveryId: string;
+  notes: string;
+}

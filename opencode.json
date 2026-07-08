@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "svc-dev",
+  "skills": {
+    "paths": [".opencode/skills"]
+  },
+  "agent": {
+    "svc-dev": {
+      "description": "Primary agent for building features in the SVC Store e-commerce project. Use for implementing new features, fixing bugs, and maintaining code quality.",
+      "mode": "primary",
+      "model": "anthropic/claude-sonnet-4-6"
+    }
+  }
+}

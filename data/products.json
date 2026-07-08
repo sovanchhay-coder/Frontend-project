@@ -1,0 +1,332 @@
+[
+  {
+    "name": "Lenovo LOQ 15",
+    "brand": "LENOVO",
+    "category": "laptop",
+    "description": "Intel HX-Series Powerhouse: Outfitted with desktop-class Intel Core processors (up to an i9-14900HX), this laptop uses a massive 24-core, 32-thread architecture. It is built to destroy heavy multitasking, complex code compilation, and intense data processing without breaking a sweat.",
+    "price": 1000,
+    "originalPrice": 12000,
+    "currency": "USD",
+    "stock": 100,
+    "warrantyMonths": 12,
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTFvTX7rM1cfTZfki97okfWj9XOt3bzTiuKB_UBlSoNA&s=10",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTFvTX7rM1cfTZfki97okfWj9XOt3bzTiuKB_UBlSoNA&s=10"
+    ],
+    "tags": [
+      "Laptop"
+    ],
+    "specs": {},
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "id": "prod-1783444473473",
+    "slug": "lenovo-loq-15",
+    "rating": 0,
+    "reviewCount": 0,
+    "soldCount": 0,
+    "createdAt": "2026-07-07T17:14:33.473Z",
+    "updatedAt": "2026-07-07T17:22:58.326Z"
+  },
+  {
+    "id": "prod-1001",
+    "name": "Make book pro",
+    "slug": "make-book-pro",
+    "brand": "APPLE",
+    "category": "laptops",
+    "description": "A high-performance laptop with a 16-inch Retina display, M4 chip, and advanced cooling system for gaming and professional workloads.",
+    "price": 2199,
+    "originalPrice": 2499,
+    "currency": "USD",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1qy7ptSVWkV5ROS6C1ek3heIfBTfhoDgzL7vTKc_C0w&s=10"
+    ],
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1qy7ptSVWkV5ROS6C1ek3heIfBTfhoDgzL7vTKc_C0w&s=10",
+    "stock": 12,
+    "warrantyMonths": 24,
+    "rating": 4.8,
+    "reviewCount": 214,
+    "soldCount": 980,
+    "specs": {
+      "cpu": "M4",
+      "gpu": "Apple GPU",
+      "ram": "32GB DDR5",
+      "storage": "2TB NVMe SSD",
+      "ssd": "2TB NVMe",
+      "os": "macOS",
+      "ports": [
+        "USB-C",
+        "Thunderbolt 4",
+        "HDMI 2.1",
+        "DisplayPort"
+      ],
+      "weight": "12.4kg"
+    },
+    "tags": [
+      "creator",
+      "4k",
+      "gaming"
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "createdAt": "2026-01-12T09:00:00.000Z",
+    "updatedAt": "2026-07-07T17:07:58.199Z"
+  },
+  {
+    "id": "prod-1002",
+    "name": "Asus ZenBook Creator Laptop",
+    "slug": "asus-zenbook-creator-laptop",
+    "brand": "ASUS",
+    "category": "laptops",
+    "description": "A 16-inch creator laptop with a color-accurate OLED display, ideal for design, video editing, and development on the go.",
+    "price": 1799,
+    "originalPrice": 1999,
+    "currency": "USD",
+    "images": [
+      "/assets/images/products/probook-16-1.png"
+    ],
+    "thumbnail": "/assets/images/products/probook-16-1.png",
+    "stock": 8,
+    "warrantyMonths": 24,
+    "rating": 4.7,
+    "reviewCount": 156,
+    "soldCount": 640,
+    "specs": {
+      "cpu": "AMD Ryzen 9 7940HS",
+      "gpu": "NVIDIA GeForce RTX 4070 Laptop",
+      "ram": "32GB DDR5",
+      "storage": "1TB NVMe SSD",
+      "ssd": "1TB NVMe",
+      "display": "16\" 3.2K OLED 120Hz",
+      "screenSize": 16,
+      "os": "Windows 11 Pro",
+      "weight": "1.9kg"
+    },
+    "tags": [
+      "creator",
+      "oled",
+      "portable"
+    ],
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "createdAt": "2026-04-02T09:00:00.000Z",
+    "updatedAt": "2026-05-20T09:00:00.000Z"
+  },
+  {
+    "id": "prod-1003",
+    "name": "Asus Rog strix Scar 18 Gaming Laptop",
+    "slug": "asus-rog-strix-scar-18-gaming-laptop",
+    "brand": "ASUS",
+    "category": "laptops",
+    "description": "An ultralight 14-inch business ultrabook with all-day battery life and a fanless silent design.",
+    "price": 1099,
+    "currency": "USD",
+    "images": [
+      "/assets/images/products/airlite-14-1.png"
+    ],
+    "thumbnail": "/assets/images/products/airlite-14-1.png",
+    "stock": 0,
+    "warrantyMonths": 12,
+    "rating": 4.5,
+    "reviewCount": 98,
+    "soldCount": 410,
+    "specs": {
+      "cpu": "Intel Core Ultra 7 155U",
+      "gpu": "Intel Arc Graphics",
+      "ram": "16GB LPDDR5",
+      "storage": "512GB NVMe SSD",
+      "ssd": "512GB NVMe",
+      "display": "14\" 2.8K IPS",
+      "screenSize": 14,
+      "os": "Windows 11 Home",
+      "weight": "1.1kg"
+    },
+    "tags": [
+      "ultrabook",
+      "business",
+      "lightweight"
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "createdAt": "2026-04-18T09:00:00.000Z",
+    "updatedAt": "2026-05-01T09:00:00.000Z"
+  },
+  {
+    "id": "prod-1004",
+    "name": "MSI Thin 15 Gaming Laptop",
+    "slug": "msi-thin-15-gaming-laptop",
+    "brand": "MSI",
+    "category": "laptops",
+    "description": "A thin and light 15-inch gaming laptop with powerful performance and sleek design.",
+    "price": 649,
+    "currency": "USD",
+    "images": [
+      "/assets/images/products/vortex-4070-1.jpg",
+      "/assets/images/products/vortex-4070-2.jpg"
+    ],
+    "thumbnail": "/assets/images/products/vortex-4070-1.jpg",
+    "stock": 34,
+    "warrantyMonths": 36,
+    "rating": 4.6,
+    "reviewCount": 302,
+    "soldCount": 1520,
+    "specs": {
+      "gpu": "NVIDIA GeForce RTX 4070 12GB",
+      "ports": [
+        "HDMI 2.1",
+        "DisplayPort 1.4a"
+      ]
+    },
+    "tags": [
+      "gpu",
+      "overclocked"
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "createdAt": "2026-02-05T09:00:00.000Z",
+    "updatedAt": "2026-05-15T09:00:00.000Z"
+  },
+  {
+    "id": "prod-1005",
+    "name": "Mechanical Keyboard",
+    "slug": "mechanical-keyboard",
+    "brand": "SVC",
+    "category": "gaming-accessories",
+    "description": "A hot-swappable 75% mechanical keyboard with per-key RGB, gasket mount, and PBT keycaps.",
+    "price": 129,
+    "originalPrice": 159,
+    "currency": "USD",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyCnQ_GfKLJvWBpSBnp-MukkOuW50V4b8eBOS0thAA3Q&s=10"
+    ],
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyCnQ_GfKLJvWBpSBnp-MukkOuW50V4b8eBOS0thAA3Q&s=10",
+    "stock": 120,
+    "warrantyMonths": 12,
+    "rating": 4.4,
+    "reviewCount": 512,
+    "soldCount": 3200,
+    "specs": {
+      "ports": [
+        "USB-C"
+      ]
+    },
+    "tags": [
+      "keyboard",
+      "rgb",
+      "hot-swap"
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "createdAt": "2026-01-20T09:00:00.000Z",
+    "updatedAt": "2026-07-07T15:45:32.836Z"
+  },
+  {
+    "id": "prod-1006",
+    "name": "Pulse 4K Webcam",
+    "slug": "pulse-4k-webcam",
+    "brand": "DJI",
+    "category": "computer-accessories",
+    "description": "A 4K UHD webcam with AI auto-framing, dual noise-cancelling mics, and a privacy shutter.",
+    "price": 89,
+    "currency": "USD",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD6tP_z9x2b6zHZZNSPodKHTVQ1HipQYH635GvI32C9g&s=10"
+    ],
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD6tP_z9x2b6zHZZNSPodKHTVQ1HipQYH635GvI32C9g&s=10",
+    "stock": 4,
+    "warrantyMonths": 12,
+    "rating": 4.2,
+    "reviewCount": 76,
+    "soldCount": 240,
+    "specs": {
+      "ports": [
+        "USB-C"
+      ]
+    },
+    "tags": [
+      "webcam",
+      "4k",
+      "streaming"
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "createdAt": "2026-05-01T09:00:00.000Z",
+    "updatedAt": "2026-07-07T17:10:31.799Z",
+    "originalPrice": 0
+  },
+  {
+    "id": "prod-1007",
+    "name": "Nova 27\" 165Hz Gaming Monitor",
+    "slug": "nova-27-165hz-gaming-monitor",
+    "brand": "Nova",
+    "category": "electronics",
+    "description": "A 27-inch QHD 165Hz IPS gaming monitor with 1ms response and adaptive sync for tear-free gameplay.",
+    "price": 329,
+    "originalPrice": 379,
+    "currency": "USD",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwAOq2HQu6ukBCrs0Iq68IpAWG_oMkrwfLaairGc-UQA&s=10"
+    ],
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwAOq2HQu6ukBCrs0Iq68IpAWG_oMkrwfLaairGc-UQA&s=10",
+    "stock": 42,
+    "warrantyMonths": 36,
+    "rating": 4.6,
+    "reviewCount": 189,
+    "soldCount": 870,
+    "specs": {
+      "display": "27\" QHD 165Hz IPS",
+      "screenSize": 27,
+      "ports": [
+        "HDMI 2.0",
+        "DisplayPort 1.4"
+      ]
+    },
+    "tags": [
+      "monitor",
+      "165hz",
+      "qhd"
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "createdAt": "2026-03-11T09:00:00.000Z",
+    "updatedAt": "2026-07-07T16:19:11.991Z"
+  },
+  {
+    "id": "prod-1008",
+    "name": "Forge 850W Gold PSU",
+    "slug": "forge-850w-gold-psu",
+    "brand": "Forge",
+    "category": "pc-components",
+    "description": "A fully modular 850W 80+ Gold power supply with a zero-RPM fan mode and 10-year warranty.",
+    "price": 139,
+    "currency": "USD",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM-zzTnUTlv7qn9AczLKIB5flEghGS8NZYxCW3YORBFw&s=10"
+    ],
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM-zzTnUTlv7qn9AczLKIB5flEghGS8NZYxCW3YORBFw&s=10",
+    "stock": 60,
+    "warrantyMonths": 120,
+    "rating": 4.7,
+    "reviewCount": 143,
+    "soldCount": 720,
+    "specs": {},
+    "tags": [
+      "psu",
+      "modular",
+      "80plus-gold"
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "createdAt": "2026-02-28T09:00:00.000Z",
+    "updatedAt": "2026-07-07T17:18:13.826Z",
+    "originalPrice": 0
+  }
+]

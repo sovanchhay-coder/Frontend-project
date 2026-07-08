@@ -47,9 +47,20 @@ axiosInstance.interceptors.response.use(
   (error: unknown) => Promise.reject(normalizeError(error)),
 );
 
+interface AxiosLikeError extends Error {
+  isAxiosError?: boolean;
+  response?: { status?: number; data?: Partial<ApiError> & Record<string, unknown> };
+  config?: unknown;
+  code?: string;
+}
+
+function isAxiosLikeError(error: unknown): error is AxiosLikeError {
+  return error instanceof Error && (error as AxiosLikeError).isAxiosError === true;
+}
+
 /** Normalize any thrown value into the app-wide {@link ApiError} shape. */
 export function normalizeError(error: unknown): ApiError {
-  if (error instanceof AxiosError) {
+  if (error instanceof AxiosError || isAxiosLikeError(error)) {
     const status = error.response?.status ?? 0;
     const data = error.response?.data as Partial<ApiError> | undefined;
     return {

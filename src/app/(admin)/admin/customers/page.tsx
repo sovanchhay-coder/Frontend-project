@@ -1,11 +1,8 @@
-import { PageWrapper } from "@/components/layout/PageWrapper";
+import type { Metadata } from "next";
+import { AdminCustomersContent } from "@/features/admin/components/AdminCustomersContent";
+
+export const metadata: Metadata = { title: "Admin — Customers" };
 
 export default function AdminCustomersPage() {
-  return (
-    <PageWrapper contained={false}>
-      <h1 className="text-2xl font-semibold tracking-tight">
-        Customer Management
-      </h1>
-    </PageWrapper>
-  );
+  return <AdminCustomersContent />;
 }

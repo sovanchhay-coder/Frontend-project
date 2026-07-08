@@ -1,6 +1,11 @@
 export * from "./types";
+export * from "./schemas";
 export { checkoutService } from "./services/checkoutService";
 export { useCheckoutFlow } from "./hooks/useCheckoutFlow";
+export { useShippingOptions } from "./hooks/useShippingOptions";
+export { usePlaceOrder } from "./hooks/usePlaceOrder";
 export { AddressStep } from "./components/AddressStep";
 export { ShippingStep } from "./components/ShippingStep";
+export { PaymentStep } from "./components/PaymentStep";
 export { ReviewStep } from "./components/ReviewStep";
+export { CheckoutWizard } from "./components/CheckoutWizard";

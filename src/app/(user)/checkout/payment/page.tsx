@@ -1,11 +1,8 @@
-import { PageWrapper } from "@/components/layout/PageWrapper";
+import { redirect } from "next/navigation";
+import { ROUTES } from "@/constants/routes";
+
+export const metadata = { title: "Checkout — Payment" };
 
 export default function CheckoutPaymentPage() {
-  return (
-    <PageWrapper>
-      <h1 className="text-2xl font-semibold tracking-tight">
-        Checkout — Payment
-      </h1>
-    </PageWrapper>
-  );
+  redirect(ROUTES.checkout);
 }

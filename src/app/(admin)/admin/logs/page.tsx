@@ -1,11 +1,8 @@
-import { PageWrapper } from "@/components/layout/PageWrapper";
+import type { Metadata } from "next";
+import { AdminLogsContent } from "@/features/admin/components/AdminLogsContent";
+
+export const metadata: Metadata = { title: "Admin — Activity Logs" };
 
 export default function AdminLogsPage() {
-  return (
-    <PageWrapper contained={false}>
-      <h1 className="text-2xl font-semibold tracking-tight">
-        User Activity Logs
-      </h1>
-    </PageWrapper>
-  );
+  return <AdminLogsContent />;
 }

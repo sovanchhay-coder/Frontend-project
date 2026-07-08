@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cat-desktops",
+    "name": "Desktops",
+    "slug": "desktops",
+    "description": "Powerful desktop computers for gaming, work, and creative production.",
+    "imageUrl": "/assets/images/categories/desktops.png",
+    "productCount": 1
+  },
+  {
+    "id": "cat-laptops",
+    "name": "Laptops",
+    "slug": "laptops",
+    "description": "Portable notebooks and ultrabooks for every lifestyle.",
+    "imageUrl": "/assets/images/categories/laptops.png",
+    "productCount": 2
+  },
+  {
+    "id": "cat-pc-components",
+    "name": "PC Components",
+    "slug": "pc-components",
+    "description": "CPUs, GPUs, memory, storage, and motherboards for builders.",
+    "imageUrl": "/assets/images/categories/pc-components.png",
+    "productCount": 1
+  },
+  {
+    "id": "cat-gaming-accessories",
+    "name": "Gaming Accessories",
+    "slug": "gaming-accessories",
+    "description": "Keyboards, mice, headsets, and monitors built for gaming.",
+    "imageUrl": "/assets/images/categories/gaming-accessories.png",
+    "productCount": 2
+  },
+  {
+    "id": "cat-computer-accessories",
+    "name": "Computer Accessories",
+    "slug": "computer-accessories",
+    "description": "Cables, docks, webcams, and everyday computing essentials.",
+    "imageUrl": "/assets/images/categories/computer-accessories.png",
+    "productCount": 1
+  },
+  {
+    "id": "cat-electronics",
+    "name": "Electronics",
+    "slug": "electronics",
+    "description": "Smart devices, networking, and consumer electronics.",
+    "imageUrl": "/assets/images/categories/electronics.png",
+    "productCount": 1
+  }
+]

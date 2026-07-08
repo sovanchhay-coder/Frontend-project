@@ -17,11 +17,13 @@ export interface CartItem {
 export interface CartState {
   items: CartItem[];
   couponCode: string | null;
+  discount: number;
 }
 
 const initialState: CartState = {
   items: [],
   couponCode: null,
+  discount: 0,
 };
 
 const cartSlice = createSlice({
@@ -58,12 +60,17 @@ const cartSlice = createSlice({
         item.quantity = Math.max(1, action.payload.quantity);
       }
     },
-    applyCoupon: (state, action: PayloadAction<string | null>) => {
-      state.couponCode = action.payload;
+    applyCoupon: (
+      state,
+      action: PayloadAction<{ code: string | null; discount?: number }>,
+    ) => {
+      state.couponCode = action.payload.code;
+      state.discount = action.payload.discount ?? 0;
     },
     clearCart: (state) => {
       state.items = [];
       state.couponCode = null;
+      state.discount = 0;
     },
   },
 });

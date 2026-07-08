@@ -1,11 +1,8 @@
-import { PageWrapper } from "@/components/layout/PageWrapper";
+import type { Metadata } from "next";
+import { AdminOrdersContent } from "@/features/admin/components/AdminOrdersContent";
+
+export const metadata: Metadata = { title: "Admin — Orders" };
 
 export default function AdminOrdersPage() {
-  return (
-    <PageWrapper contained={false}>
-      <h1 className="text-2xl font-semibold tracking-tight">
-        Order Management
-      </h1>
-    </PageWrapper>
-  );
+  return <AdminOrdersContent />;
 }

@@ -15,6 +15,9 @@ export const ENDPOINTS = {
     me: "/auth/me",
     otpGenerate: "/auth/otp/generate",
     otpVerify: "/auth/otp/verify",
+    updateProfile: "/auth/profile",
+    changeEmail: "/auth/email",
+    changePassword: "/auth/password",
   },
   products: {
     list: "/products",
@@ -56,6 +59,9 @@ export const ENDPOINTS = {
     assigned: "/delivery/assigned",
     detail: (id: string) => `/delivery/${id}`,
     updateStatus: (id: string) => `/delivery/${id}/status`,
+  },
+  banners: {
+    list: "/banners",
   },
   admin: {
     stats: "/admin/stats",

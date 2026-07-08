@@ -1,0 +1,20 @@
+[
+  {
+    "title": "SVC Stoe",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVRny-ziBKIH2CNfnkLSa9tRV3oBwEpuCcitd1laUSrJGsrckgAOBalY60&s=10",
+    "linkUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVRny-ziBKIH2CNfnkLSa9tRV3oBwEpuCcitd1laUSrJGsrckgAOBalY60&s=10",
+    "type": "homepage",
+    "order": 3,
+    "active": true,
+    "id": "banner-1783438925014"
+  },
+  {
+    "title": "Discoun",
+    "imageUrl": "https://img.magnific.com/free-psd/black-friday-super-sale-facebook-cover-banner-template_120329-5178.jpg?semt=ais_hybrid&w=740&q=80",
+    "linkUrl": "https://img.magnific.com/free-psd/black-friday-super-sale-facebook-cover-banner-template_120329-5178.jpg?semt=ais_hybrid&w=740&q=80",
+    "type": "homepage",
+    "order": 3,
+    "active": true,
+    "id": "banner-1783439180841"
+  }
+]

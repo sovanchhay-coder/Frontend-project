@@ -1,0 +1,29 @@
+[
+  {
+    "id": "banner-1",
+    "title": "Summer Tech Sale",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU4yqkbcYMJavr_jOFfGga-iFAmHT53zMd_cjuaV4z4w&s=10",
+    "linkUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU4yqkbcYMJavr_jOFfGga-iFAmHT53zMd_cjuaV4z4w&s=10",
+    "type": "promotion",
+    "active": true,
+    "order": 1
+  },
+  {
+    "id": "banner-2",
+    "title": "New Arrivals",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq4gKg9yG1LkqlBO2OQWM9XSD5DZgCNMCFFjuehyf6YA&s=10",
+    "linkUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq4gKg9yG1LkqlBO2OQWM9XSD5DZgCNMCFFjuehyf6YA&s=10",
+    "type": "homepage",
+    "active": true,
+    "order": 2
+  },
+  {
+    "id": "banner-3",
+    "title": "Gaming Gear Up",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0gKg9yG1LkqlBO2OQWM9XSD5DZgCNMCFFjuehyf6YA&s=10",
+    "linkUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0gKg9yG1LkqlBO2OQWM9XSD5DZgCNMCFFjuehyf6YA&s=10",
+    "type": "promotion",
+    "active": true,
+    "order": 3
+  }
+]

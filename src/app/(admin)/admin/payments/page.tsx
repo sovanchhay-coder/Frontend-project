@@ -1,11 +1,8 @@
-import { PageWrapper } from "@/components/layout/PageWrapper";
+import type { Metadata } from "next";
+import { AdminPaymentsContent } from "@/features/admin/components/AdminPaymentsContent";
+
+export const metadata: Metadata = { title: "Admin — Payments" };
 
 export default function AdminPaymentsPage() {
-  return (
-    <PageWrapper contained={false}>
-      <h1 className="text-2xl font-semibold tracking-tight">
-        Payment Management
-      </h1>
-    </PageWrapper>
-  );
+  return <AdminPaymentsContent />;
 }

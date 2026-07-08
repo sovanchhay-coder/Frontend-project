@@ -48,6 +48,12 @@ export function isCancellable(status: OrderStatus): boolean {
   return CANCELLABLE_STATUSES.includes(status);
 }
 
+/** All order statuses (timeline + cancelled). */
+export const ORDER_STATUS_LIST: readonly OrderStatus[] = [
+  ...ORDER_TIMELINE,
+  ORDER_STATUS.cancelled,
+];
+
 /** Statuses a delivery staff member is allowed to set. */
 export const DELIVERY_UPDATABLE_STATUSES: readonly OrderStatus[] = [
   ORDER_STATUS.confirmed,

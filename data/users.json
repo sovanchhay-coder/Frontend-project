@@ -1,0 +1,72 @@
+[
+  {
+    "id": "user-admin-1",
+    "name": "Sokha Admin",
+    "email": "admin@svcstore.com",
+    "phone": "+855 12 000 111",
+    "address": "St. 271, Phnom Penh, Cambodia",
+    "role": "admin",
+    "avatarUrl": "/assets/images/avatars/admin.png",
+    "blocked": false,
+    "createdAt": "2025-11-01T09:00:00.000Z",
+    "password": "password123"
+  },
+  {
+    "id": "user-shopper-1",
+    "name": "Dara Chan",
+    "email": "dara@example.com",
+    "phone": "+855 96 222 333",
+    "address": "St. 105, Siem Reap, Cambodia",
+    "role": "user",
+    "avatarUrl": "/assets/images/avatars/dara.png",
+    "blocked": false,
+    "createdAt": "2026-01-15T09:00:00.000Z",
+    "password": "password123"
+  },
+  {
+    "id": "user-shopper-2",
+    "name": "Bopha Ny",
+    "email": "bopha@example.com",
+    "phone": "+855 70 444 555",
+    "address": "St. 200, Battambang, Cambodia",
+    "role": "user",
+    "avatarUrl": "/assets/images/avatars/bopha.png",
+    "blocked": true,
+    "createdAt": "2026-02-20T09:00:00.000Z",
+    "password": "password123"
+  },
+  {
+    "id": "user-delivery-1",
+    "name": "Vibol Sen",
+    "email": "delivery@svcstore.com",
+    "phone": "+855 89 666 777",
+    "address": "St. 51, Phnom Penh, Cambodia",
+    "role": "delivery",
+    "avatarUrl": "/assets/images/avatars/vibol.png",
+    "blocked": false,
+    "createdAt": "2025-12-05T09:00:00.000Z",
+    "password": "password123"
+  },
+  {
+    "id": "user-1783445587362",
+    "name": "Sor sovanchhay",
+    "email": "sovanchhaysor@gmail.com",
+    "phone": "+855-10-508-262",
+    "role": "user",
+    "avatarUrl": "/assets/images/avatars/default.png",
+    "password": "Chhay007",
+    "blocked": false,
+    "createdAt": "2026-07-07T17:33:07.362Z"
+  },
+  {
+    "id": "user-1783445725476",
+    "name": "Sor sovanchhay",
+    "email": "sovannchhaysor@gmail.com",
+    "phone": "+855-10-508-262",
+    "role": "user",
+    "avatarUrl": "/assets/images/avatars/default.png",
+    "password": "Chhay007",
+    "blocked": false,
+    "createdAt": "2026-07-07T17:35:25.476Z"
+  }
+]

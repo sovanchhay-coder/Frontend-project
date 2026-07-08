@@ -1,12 +1,35 @@
 "use client";
 
+import { Badge, type BadgeProps } from "@/components/ui/badge";
 import type { PaymentStatus } from "../types";
 
-export interface PaymentStatusBadgeProps {
+export interface PaymentStatusBadgeProps extends Omit<BadgeProps, "variant"> {
   status: PaymentStatus;
 }
 
-/** Placeholder — payment status badge built in the payment milestone. */
-export function PaymentStatusBadge(_props: PaymentStatusBadgeProps) {
-  return <span data-component="PaymentStatusBadge" />;
+const statusVariant: Record<PaymentStatus, BadgeProps["variant"]> = {
+  pending: "warning",
+  success: "success",
+  failed: "destructive",
+  expired: "secondary",
+};
+
+const statusLabel: Record<PaymentStatus, string> = {
+  pending: "Pending",
+  success: "Paid",
+  failed: "Failed",
+  expired: "Expired",
+};
+
+/** Payment status badge with standard color mapping. */
+export function PaymentStatusBadge({
+  status,
+  className,
+  ...props
+}: PaymentStatusBadgeProps) {
+  return (
+    <Badge variant={statusVariant[status]} className={className} {...props}>
+      {statusLabel[status]}
+    </Badge>
+  );
 }

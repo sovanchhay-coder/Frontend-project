@@ -1,8 +1,12 @@
+import type { Metadata } from "next";
 import { PageWrapper } from "@/components/layout/PageWrapper";
+import { ProductDetailView } from "@/features/products/components/ProductDetailView";
 
 interface ProductDetailPageProps {
   params: Promise<{ id: string }>;
 }
+
+export const metadata: Metadata = { title: "Product Detail" };
 
 export default async function ProductDetailPage({
   params,
@@ -10,10 +14,7 @@ export default async function ProductDetailPage({
   const { id } = await params;
   return (
     <PageWrapper>
-      <h1 className="text-2xl font-semibold tracking-tight">Product {id}</h1>
-      <p className="text-muted-foreground mt-2">
-        Product detail, specs, reviews, and related products.
-      </p>
+      <ProductDetailView id={id} />
     </PageWrapper>
   );
 }

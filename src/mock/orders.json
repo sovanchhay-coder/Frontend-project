@@ -28,7 +28,7 @@
   {
     "id": "order-5002",
     "userId": "user-shopper-1",
-    "status": "order_placed",
+    "status": "delivered",
     "items": [
       { "productId": "prod-1007", "name": "SVC Nova 27\" 165Hz Gaming Monitor", "price": 329.0, "quantity": 2 }
     ],

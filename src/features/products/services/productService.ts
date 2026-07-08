@@ -29,6 +29,13 @@ function applyQuery(list: Product[], q: URLSearchParams): Product[] {
   const maxPrice = q.get("maxPrice");
   const inStockOnly = q.get("inStockOnly");
   const sort = q.get("sort");
+  const cpu = q.get("cpu");
+  const gpu = q.get("gpu");
+  const ram = q.get("ram");
+  const storage = q.get("storage");
+  const ssd = q.get("ssd");
+  const hdd = q.get("hdd");
+  const screenSize = q.get("screenSize");
 
   if (search) {
     result = result.filter(
@@ -42,6 +49,42 @@ function applyQuery(list: Product[], q: URLSearchParams): Product[] {
   if (brand) {
     const brands = brand.split(",").map((b) => b.toLowerCase());
     result = result.filter((p) => brands.includes(p.brand.toLowerCase()));
+  }
+  if (cpu) {
+    const cpus = cpu.split(",").map((c) => c.toLowerCase());
+    result = result.filter(
+      (p) => p.specs.cpu && cpus.includes(p.specs.cpu.toLowerCase()),
+    );
+  }
+  if (gpu) {
+    const gpus = gpu.split(",").map((g) => g.toLowerCase());
+    result = result.filter(
+      (p) => p.specs.gpu && gpus.includes(p.specs.gpu.toLowerCase()),
+    );
+  }
+  if (ram) {
+    const rams = ram.split(",").map((r) => r.toLowerCase());
+    result = result.filter(
+      (p) => p.specs.ram && rams.includes(p.specs.ram.toLowerCase()),
+    );
+  }
+  if (storage) {
+    const storages = storage.split(",").map((s) => s.toLowerCase());
+    result = result.filter(
+      (p) =>
+        p.specs.storage &&
+        storages.includes(p.specs.storage.toLowerCase()),
+    );
+  }
+  if (ssd === "true")
+    result = result.filter((p) => p.specs.ssd && p.specs.ssd.length > 0);
+  if (hdd === "true")
+    result = result.filter((p) => p.specs.hdd && p.specs.hdd.length > 0);
+  if (screenSize) {
+    const sizes = screenSize.split(",").map(Number);
+    result = result.filter(
+      (p) => p.specs.screenSize && sizes.includes(p.specs.screenSize),
+    );
   }
   if (minPrice) result = result.filter((p) => p.price >= Number(minPrice));
   if (maxPrice) result = result.filter((p) => p.price <= Number(maxPrice));

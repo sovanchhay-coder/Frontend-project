@@ -1,8 +1,14 @@
 "use client";
 
-import { keepPreviousData, useQuery } from "@tanstack/react-query";
+import {
+  keepPreviousData,
+  useQuery,
+  type UseQueryResult,
+  type UseQueryOptions,
+} from "@tanstack/react-query";
 import { productService } from "../services/productService";
-import type { ProductQueryParams } from "../types";
+import type { PaginatedResponse } from "@/types/common";
+import type { Product, ProductQueryParams } from "../types";
 
 export const productKeys = {
   all: ["products"] as const,
@@ -13,10 +19,17 @@ export const productKeys = {
 };
 
 /** Paginated / filtered product list. Server state owned by TanStack Query. */
-export function useProducts(params?: ProductQueryParams) {
+export function useProducts(
+  params?: ProductQueryParams,
+  options?: Omit<
+    UseQueryOptions<PaginatedResponse<Product>, Error>,
+    "queryKey" | "queryFn" | "placeholderData"
+  >,
+): UseQueryResult<PaginatedResponse<Product>, Error> {
   return useQuery({
     queryKey: productKeys.list(params),
     queryFn: () => productService.getProducts(params),
     placeholderData: keepPreviousData,
+    ...options,
   });
 }

@@ -24,21 +24,20 @@ export function useCart() {
   const dispatch = useAppDispatch();
   const items = useAppSelector((state) => state.cart.items);
   const couponCode = useAppSelector((state) => state.cart.couponCode);
+  const discount = useAppSelector((state) => state.cart.discount);
 
   const totals = useMemo<CartTotals>(() => {
     const subtotal = items.reduce(
       (sum, item) => sum + item.price * item.quantity,
       0,
     );
-    // Discount resolution is finalized server-side; 0 until a coupon applies.
-    const discount = 0;
     const taxable = Math.max(0, subtotal - discount);
     const tax = Number((taxable * TAX_RATE).toFixed(2));
     const shipping =
       subtotal === 0 || subtotal >= FREE_SHIPPING_THRESHOLD ? 0 : FLAT_SHIPPING;
     const grandTotal = Number((taxable + tax + shipping).toFixed(2));
     return { subtotal, discount, tax, shipping, grandTotal };
-  }, [items]);
+  }, [items, discount]);
 
   const itemCount = items.reduce((sum, item) => sum + item.quantity, 0);
 
@@ -52,7 +51,8 @@ export function useCart() {
     remove: (productId: string) => dispatch(removeItem(productId)),
     setQuantity: (productId: string, quantity: number) =>
       dispatch(updateQuantity({ productId, quantity })),
-    setCoupon: (code: string | null) => dispatch(applyCoupon(code)),
+    setCoupon: (code: string | null, couponDiscount = 0) =>
+      dispatch(applyCoupon({ code, discount: couponDiscount })),
     clear: () => dispatch(clearCart()),
   };
 }

@@ -1,11 +1,8 @@
-import { PageWrapper } from "@/components/layout/PageWrapper";
+import type { Metadata } from "next";
+import { AdminBannersContent } from "@/features/admin/components/AdminBannersContent";
+
+export const metadata: Metadata = { title: "Admin — Banners" };
 
 export default function AdminBannersPage() {
-  return (
-    <PageWrapper contained={false}>
-      <h1 className="text-2xl font-semibold tracking-tight">
-        Banner Management
-      </h1>
-    </PageWrapper>
-  );
+  return <AdminBannersContent />;
 }
